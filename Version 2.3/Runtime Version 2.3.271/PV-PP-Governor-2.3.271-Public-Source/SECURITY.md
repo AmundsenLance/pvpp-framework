@@ -6,7 +6,7 @@
 
 Please report a suspected vulnerability **privately**. **Do not open a public issue** and do not post details publicly before there has been time to fix them.
 
-Contact: **[owner to supply]**   (this line must name a private channel before this repository is published; the release check refuses to publish while it is a placeholder)
+Contact: amundsenlance@gmail.com
 
 Include: the version (`pip show pvpp-governor`), your platform, what you did, what you expected, what happened, and the smallest input that shows it. Do not send real
 credentials or real personal data.
