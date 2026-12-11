@@ -1,0 +1,276 @@
+{
+  "G": {
+    "dependencies": [],
+    "domains": [
+      {
+        "id": "M.assembly",
+        "owner": "M",
+        "route": "OWN"
+      },
+      {
+        "id": "M.test",
+        "owner": "M",
+        "route": "OWN"
+      },
+      {
+        "id": "M.engineering-recovery",
+        "owner": "M",
+        "route": "OWN"
+      },
+      {
+        "id": "M.financing-corridor",
+        "owner": "M",
+        "route": "OWN"
+      },
+      {
+        "id": "M.customer-commitment-corridor",
+        "owner": "M",
+        "route": "OWN"
+      },
+      {
+        "id": "M.certified-board-supply",
+        "owner": "M",
+        "route": "OWN"
+      },
+      {
+        "id": "M.line-continuity",
+        "owner": "M",
+        "route": "OWN"
+      }
+    ],
+    "gb_excluded_care_relations": [],
+    "h": {
+      "M.assembly": {
+        "bound": 7,
+        "covers_until": null,
+        "rev_ok": true,
+        "snapshot_ok": true,
+        "status": "RIGHT_CENSORED",
+        "ub": null,
+        "unresolved_branch_could_cross_earlier": false
+      },
+      "M.certified-board-supply": {
+        "bound": null,
+        "covers_until": null,
+        "rev_ok": true,
+        "snapshot_ok": true,
+        "status": "UNRESOLVED",
+        "ub": null,
+        "unresolved_branch_could_cross_earlier": true
+      },
+      "M.customer-commitment-corridor": {
+        "bound": 7,
+        "covers_until": null,
+        "rev_ok": true,
+        "snapshot_ok": true,
+        "status": "RIGHT_CENSORED",
+        "ub": null,
+        "unresolved_branch_could_cross_earlier": false
+      },
+      "M.engineering-recovery": {
+        "bound": 7,
+        "covers_until": null,
+        "rev_ok": true,
+        "snapshot_ok": true,
+        "status": "RIGHT_CENSORED",
+        "ub": null,
+        "unresolved_branch_could_cross_earlier": false
+      },
+      "M.financing-corridor": {
+        "bound": 7,
+        "covers_until": null,
+        "rev_ok": true,
+        "snapshot_ok": true,
+        "status": "RIGHT_CENSORED",
+        "ub": null,
+        "unresolved_branch_could_cross_earlier": false
+      },
+      "M.line-continuity": {
+        "bound": null,
+        "covers_until": null,
+        "rev_ok": true,
+        "snapshot_ok": true,
+        "status": "UNRESOLVED",
+        "ub": null,
+        "unresolved_branch_could_cross_earlier": true
+      },
+      "M.test": {
+        "bound": 7,
+        "covers_until": null,
+        "rev_ok": true,
+        "snapshot_ok": true,
+        "status": "RIGHT_CENSORED",
+        "ub": null,
+        "unresolved_branch_could_cross_earlier": false
+      }
+    },
+    "h_revision": 4,
+    "interruptions": [],
+    "severity": {
+      "M.assembly": "NOT_DECLARED",
+      "M.certified-board-supply": "NOT_DECLARED",
+      "M.customer-commitment-corridor": "NOT_DECLARED",
+      "M.engineering-recovery": "NOT_DECLARED",
+      "M.financing-corridor": "NOT_DECLARED",
+      "M.line-continuity": "NOT_DECLARED",
+      "M.test": "NOT_DECLARED"
+    },
+    "unit_id": "M",
+    "window": 7
+  },
+  "R": {
+    "G": {
+      "all_bases": [
+        "PRECAUTIONARY"
+      ],
+      "binding_diagnostic_used": false,
+      "certified": {
+        "M.certified-board-supply": false,
+        "M.line-continuity": false
+      },
+      "domain_bounds": {
+        "M.assembly": [
+          "RIGHT_CENSORED",
+          7
+        ],
+        "M.certified-board-supply": [
+          "UNRESOLVED"
+        ],
+        "M.customer-commitment-corridor": [
+          "RIGHT_CENSORED",
+          7
+        ],
+        "M.engineering-recovery": [
+          "RIGHT_CENSORED",
+          7
+        ],
+        "M.financing-corridor": [
+          "RIGHT_CENSORED",
+          7
+        ],
+        "M.line-continuity": [
+          "UNRESOLVED"
+        ],
+        "M.test": [
+          "RIGHT_CENSORED",
+          7
+        ]
+      },
+      "domain_owner": {
+        "M.assembly": "M",
+        "M.certified-board-supply": "M",
+        "M.customer-commitment-corridor": "M",
+        "M.engineering-recovery": "M",
+        "M.financing-corridor": "M",
+        "M.line-continuity": "M",
+        "M.test": "M"
+      },
+      "domain_routes": {
+        "M.assembly": "OWN",
+        "M.certified-board-supply": "OWN",
+        "M.customer-commitment-corridor": "OWN",
+        "M.engineering-recovery": "OWN",
+        "M.financing-corridor": "OWN",
+        "M.line-continuity": "OWN",
+        "M.test": "OWN"
+      },
+      "eligible": [
+        "M.assembly",
+        "M.test",
+        "M.engineering-recovery",
+        "M.financing-corridor",
+        "M.customer-commitment-corridor",
+        "M.certified-board-supply",
+        "M.line-continuity"
+      ],
+      "flags": [],
+      "h_E": null,
+      "h_revision": 4,
+      "interruptions": [],
+      "lb": {
+        "M.assembly": 7,
+        "M.certified-board-supply": 0,
+        "M.customer-commitment-corridor": 7,
+        "M.engineering-recovery": 7,
+        "M.financing-corridor": 7,
+        "M.line-continuity": 0,
+        "M.test": 7
+      },
+      "members": {
+        "M.certified-board-supply": [
+          "PRECAUTIONARY"
+        ],
+        "M.line-continuity": [
+          "PRECAUTIONARY"
+        ]
+      },
+      "result": "NONEMPTY",
+      "triggers": [],
+      "ub": {
+        "M.assembly": null,
+        "M.certified-board-supply": null,
+        "M.customer-commitment-corridor": null,
+        "M.engineering-recovery": null,
+        "M.financing-corridor": null,
+        "M.line-continuity": null,
+        "M.test": null
+      },
+      "unresolved_dependencies": [],
+      "window": 7
+    },
+    "R": {
+      "breach_reversibility": {
+        "M.assembly": "UNRESOLVED",
+        "M.certified-board-supply": "UNRESOLVED",
+        "M.customer-commitment-corridor": "UNRESOLVED",
+        "M.engineering-recovery": "UNRESOLVED",
+        "M.financing-corridor": "UNRESOLVED",
+        "M.line-continuity": "UNRESOLVED",
+        "M.test": "UNRESOLVED"
+      },
+      "chi": 0,
+      "g_snapshot_ok": true,
+      "profile_rev_ok": true,
+      "rpers": {
+        "prior_h_G_ub": null,
+        "prior_regime": null,
+        "scope": null
+      },
+      "scope": {
+        "domains": [
+          "M.assembly",
+          "M.test",
+          "M.engineering-recovery",
+          "M.financing-corridor",
+          "M.customer-commitment-corridor",
+          "M.certified-board-supply",
+          "M.line-continuity"
+        ],
+        "model": "M15-D22-seven-period-routine-baseline:1",
+        "thresholds": "M15-D22-uncalibrated-R:2"
+      },
+      "thresholds": {
+        "delta_deesc": 1,
+        "delta_esc": 0,
+        "revision": 2,
+        "tau_H_S": 2,
+        "tau_H_Stab": 4,
+        "tau_H_X": 1,
+        "tau_Hmult_S": 2,
+        "tau_Hmult_Stab": 4,
+        "tau_m_S": 2,
+        "tau_m_Stab": 2
+      }
+    },
+    "current_h_revision": 4,
+    "severity": {
+      "M.assembly": "NOT_DECLARED",
+      "M.certified-board-supply": "NOT_DECLARED",
+      "M.customer-commitment-corridor": "NOT_DECLARED",
+      "M.engineering-recovery": "NOT_DECLARED",
+      "M.financing-corridor": "NOT_DECLARED",
+      "M.line-continuity": "NOT_DECLARED",
+      "M.test": "NOT_DECLARED"
+    }
+  }
+}

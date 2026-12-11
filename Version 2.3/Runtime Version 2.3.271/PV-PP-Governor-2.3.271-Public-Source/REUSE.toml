@@ -1,0 +1,9 @@
+# REUSE (https://reuse.software) licensing for the whole repository, declared here so that no existing file has to be edited: the core of this tree is byte-locked and many
+# files are hash-pinned, so SPDX headers cannot be added to them (Build 2.3.270, decision D6). New files may also carry a header; this annotation covers every file.
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Lance Amundsen"
+SPDX-License-Identifier = "Apache-2.0"

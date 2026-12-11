@@ -1,0 +1,131 @@
+{
+ "ok": true,
+ "problems": [],
+ "components": [
+  {
+   "name": "pvpp-governor",
+   "version": "0.9.0b2",
+   "licence": "Apache-2.0"
+  },
+  {
+   "name": "annotated-types",
+   "version": "0.8.0",
+   "licence": "MIT"
+  },
+  {
+   "name": "anyio",
+   "version": "4.16.0",
+   "licence": "MIT"
+  },
+  {
+   "name": "click",
+   "version": "8.5.1",
+   "licence": "BSD-3-Clause"
+  },
+  {
+   "name": "h11",
+   "version": "0.16.0",
+   "licence": "MIT"
+  },
+  {
+   "name": "httpcore2",
+   "version": "2.18.1",
+   "licence": "BSD-3-Clause"
+  },
+  {
+   "name": "httpx2",
+   "version": "2.18.1",
+   "licence": "BSD-3-Clause"
+  },
+  {
+   "name": "idna",
+   "version": "3.22",
+   "licence": "BSD-3-Clause"
+  },
+  {
+   "name": "iniconfig",
+   "version": "2.3.1",
+   "licence": "MIT"
+  },
+  {
+   "name": "mcp",
+   "version": "2.3.0",
+   "licence": "MIT"
+  },
+  {
+   "name": "mcp-types",
+   "version": "2.3.0",
+   "licence": "MIT"
+  },
+  {
+   "name": "opentelemetry-api",
+   "version": "1.46.1",
+   "licence": "Apache-2.0"
+  },
+  {
+   "name": "packaging",
+   "version": "26.3",
+   "licence": "Apache-2.0 OR BSD-2-Clause"
+  },
+  {
+   "name": "pluggy",
+   "version": "1.7.0",
+   "licence": "MIT"
+  },
+  {
+   "name": "pydantic",
+   "version": "2.14.4",
+   "licence": "MIT"
+  },
+  {
+   "name": "pydantic-core",
+   "version": "2.50.5",
+   "licence": "MIT"
+  },
+  {
+   "name": "pygments",
+   "version": "2.21.0",
+   "licence": "BSD-2-Clause"
+  },
+  {
+   "name": "pyjwt",
+   "version": "2.15.1",
+   "licence": "MIT"
+  },
+  {
+   "name": "pytest",
+   "version": "9.2.0",
+   "licence": "MIT"
+  },
+  {
+   "name": "python-multipart",
+   "version": "0.0.34",
+   "licence": "Apache-2.0"
+  },
+  {
+   "name": "sse-starlette",
+   "version": "3.7.1",
+   "licence": "BSD-3-Clause"
+  },
+  {
+   "name": "starlette",
+   "version": "1.10.0",
+   "licence": "BSD-3-Clause"
+  },
+  {
+   "name": "truststore",
+   "version": "0.10.5",
+   "licence": "MIT"
+  },
+  {
+   "name": "typing-inspection",
+   "version": "0.4.5",
+   "licence": "MIT"
+  },
+  {
+   "name": "uvicorn",
+   "version": "0.56.0",
+   "licence": "BSD-3-Clause"
+  }
+ ]
+}

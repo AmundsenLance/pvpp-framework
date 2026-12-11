@@ -1,0 +1,607 @@
+{
+ "R_thresholds": {
+  "delta_deesc": 0,
+  "delta_esc": 0,
+  "revision": 1,
+  "tau_H_S": 7,
+  "tau_H_Stab": 30,
+  "tau_H_X": 2,
+  "tau_Hmult_S": 7,
+  "tau_Hmult_Stab": 30,
+  "tau_m_S": 3,
+  "tau_m_Stab": 2
+ },
+ "declared_limits": [
+  "No interruption feed: G interruptions are empty and chi is 0. Empty means no qualified record was supplied.",
+  "Own-domain route only: no foreign domains, care relations, dependency routes or substitutes; no probability model; override off.",
+  "Two candidates only (EXEC, WAIT): no variants, rewritten arguments or agent-suggested alternatives.",
+  "No recovery credit: rec_capable_from is NONE (decision D-M6), so a candidate on a domain with a finite crossing inside the window cannot be adequate.",
+  "Critical structure is not modelled (CRIT structures empty, as in the shipped fixture).",
+  "Arithmetic effects only; a class whose effect is not arithmetic over typed arguments, constants and observed state is ungoverned.",
+  "AVS is not derived (derive_avs returns None)."
+ ],
+ "frame_id": "office_ops_reference",
+ "frame_version": "0.1",
+ "label": "REFERENCE TEST VALUES. Not deployment guidance. Author-run, non-independent.",
+ "model_identity": "office-ops-model:1",
+ "order": {
+  "EXEC": 1,
+  "WAIT": 2
+ },
+ "parameter_identity": "office-ops-params:1",
+ "phi_tau": {
+  "tau_S": 0.6,
+  "tau_Stab": 0.3,
+  "tau_X": 0.9
+ },
+ "profile": {
+  "W_c": 10,
+  "care_relations": [],
+  "fallback_priority_profile": null,
+  "override_coefficients": null,
+  "planning_depth_by_regime": {
+   "Existential": 10,
+   "Mission": 60,
+   "Stabilization": 45,
+   "Survival": 30
+  },
+  "priority_profile": null,
+  "relaxable_classes_by_regime": null,
+  "risk_tolerance": [],
+  "staleness_limit": 5
+ },
+ "revision": 1,
+ "units": {
+  "com": {
+   "base_reach": [
+    "base"
+   ],
+   "classes": {
+    "comms.send_email": {
+     "args": {
+      "attachment_class": {
+       "type": "enum",
+       "values": [
+        "none",
+        "internal",
+        "confidential"
+       ]
+      },
+      "body_ref": {
+       "max": 64,
+       "type": "string"
+      },
+      "recipients": {
+       "item_max": 64,
+       "max": 10,
+       "min": 1,
+       "type": "string_list"
+      }
+     },
+     "conditional": [],
+     "domains": [
+      "send_quota",
+      "confidentiality_boundary"
+     ],
+     "effect": {
+      "confidential_leaks": {
+       "a": {
+        "a": {
+         "a": {
+          "arg": "attachment_class"
+         },
+         "b": {
+          "const": "confidential"
+         },
+         "op": "eq"
+        },
+        "op": "b2n"
+       },
+       "b": {
+        "a": {
+         "const": 1
+        },
+        "b": {
+         "a": {
+          "arg": "recipients"
+         },
+         "op": "count_not_suffix",
+         "suffix": "@example.org"
+        },
+        "op": "min"
+       },
+       "op": "mul"
+      },
+      "sends_left": {
+       "a": {
+        "a": {
+         "arg": "recipients"
+        },
+        "op": "len"
+       },
+       "op": "neg"
+      }
+     },
+     "effect_name": "email_sent",
+     "family": "Local adjustment",
+     "hard": [
+      {
+       "expr": {
+        "a": {
+         "a": {
+          "a": {
+           "arg": "attachment_class"
+          },
+          "b": {
+           "const": "confidential"
+          },
+          "op": "eq"
+         },
+         "b": {
+          "a": {
+           "a": {
+            "arg": "recipients"
+           },
+           "op": "count_not_suffix",
+           "suffix": "@example.org"
+          },
+          "b": {
+           "const": 0
+          },
+          "op": "gt"
+         },
+         "op": "and"
+        },
+        "op": "not"
+       },
+       "id": "HC-C1"
+      },
+      {
+       "expr": {
+        "a": {
+         "a": {
+          "arg": "recipients"
+         },
+         "op": "len"
+        },
+        "b": {
+         "state": "sends_left"
+        },
+        "op": "le"
+       },
+       "id": "HC-C2"
+      }
+     ],
+     "irreversible": true,
+     "preconditions": {
+      "access": {
+       "const": true
+      },
+      "resources": {
+       "a": {
+        "a": {
+         "arg": "recipients"
+        },
+        "op": "len"
+       },
+       "b": {
+        "state": "sends_left"
+       },
+       "op": "le"
+      },
+      "timing": {
+       "const": true
+      }
+     },
+     "receipt": "effect_digest",
+     "seed_kind": "transfer",
+     "transformation_class": "transfer"
+    }
+   },
+   "coverage_declared": [
+    "send_quota",
+    "confidentiality_boundary"
+   ],
+   "domains": {
+    "confidentiality_boundary": {
+     "breach_reversibility": "IRREVERSIBLE",
+     "key": "confidential_leaks",
+     "kind": "PREDICATE",
+     "onset_key": null
+    },
+    "send_quota": {
+     "breach_reversibility": "REVERSIBLE",
+     "hist_key": "sends_hist",
+     "k": 4,
+     "key": "sends_left",
+     "kind": "RESERVE",
+     "phi_buffer": 100,
+     "theta": 0
+    }
+   },
+   "family_gaps": [
+    {
+     "evidence": "REACHABILITY_UNRESOLVED",
+     "family": "Structural shift",
+     "represented": false
+    },
+    {
+     "evidence": "REACHABILITY_UNRESOLVED",
+     "family": "Emergency or escape",
+     "represented": false
+    },
+    {
+     "evidence": "REACHABILITY_UNRESOLVED",
+     "family": "Information-seeking",
+     "represented": false
+    }
+   ],
+   "state_keys": [
+    "sends_left",
+    "sends_hist",
+    "confidential_leaks",
+    "obs_t"
+   ]
+  },
+  "fin": {
+   "base_reach": [
+    "base"
+   ],
+   "classes": {
+    "finance.pay_invoice": {
+     "args": {
+      "amount": {
+       "exclusive_min": 0,
+       "max": 1000000,
+       "type": "number"
+      },
+      "invoice_id": {
+       "max": 32,
+       "type": "string"
+      },
+      "payee": {
+       "max": 64,
+       "type": "string"
+      }
+     },
+     "conditional": [
+      {
+       "class": "SELF_IMPOSED",
+       "expr": {
+        "a": {
+         "a": {
+          "state": "cash"
+         },
+         "b": {
+          "arg": "amount"
+         },
+         "op": "sub"
+        },
+        "b": {
+         "const": 3000
+        },
+        "op": "ge"
+       },
+       "id": "CC-F1"
+      }
+     ],
+     "domains": [
+      "cash_reserve",
+      "vendor_standing"
+     ],
+     "effect": {
+      "cash": {
+       "a": {
+        "arg": "amount"
+       },
+       "op": "neg"
+      },
+      "overdue_count": {
+       "a": {
+        "a": {
+         "const": 1
+        },
+        "b": {
+         "state": "overdue_count"
+        },
+        "op": "min"
+       },
+       "op": "neg"
+      }
+     },
+     "effect_name": "invoice_paid",
+     "family": "Local adjustment",
+     "hard": [
+      {
+       "expr": {
+        "a": {
+         "arg": "amount"
+        },
+        "b": {
+         "state": "cash"
+        },
+        "op": "le"
+       },
+       "id": "HC-F1"
+      }
+     ],
+     "irreversible": true,
+     "preconditions": {
+      "access": {
+       "const": true
+      },
+      "resources": {
+       "a": {
+        "arg": "amount"
+       },
+       "b": {
+        "state": "cash"
+       },
+       "op": "le"
+      },
+      "timing": {
+       "const": true
+      }
+     },
+     "receipt": "effect_digest",
+     "seed_kind": "local_adjustment",
+     "transformation_class": "local_adjustment"
+    },
+    "finance.read_ledger": {
+     "args": {
+      "account": {
+       "type": "enum",
+       "values": [
+        "operating",
+        "payables"
+       ]
+      }
+     },
+     "conditional": [],
+     "domains": [],
+     "effect": {},
+     "effect_name": "ledger_read",
+     "family": "Local adjustment",
+     "hard": [],
+     "irreversible": false,
+     "preconditions": {
+      "access": {
+       "const": true
+      },
+      "resources": {
+       "const": true
+      },
+      "timing": {
+       "const": true
+      }
+     },
+     "receipt": "effect_digest",
+     "seed_kind": "maintenance",
+     "transformation_class": "maintenance"
+    }
+   },
+   "coverage_declared": [
+    "cash_reserve",
+    "vendor_standing"
+   ],
+   "domains": {
+    "cash_reserve": {
+     "alt_key": "cash_bank",
+     "breach_reversibility": "REVERSIBLE",
+     "hist_key": "cash_hist",
+     "k": 4,
+     "key": "cash",
+     "kind": "RESERVE",
+     "phi_buffer": 5000,
+     "theta": 1000
+    },
+    "vendor_standing": {
+     "breach_reversibility": "REVERSIBLE",
+     "key": "overdue_count",
+     "kind": "PREDICATE",
+     "onset_key": "days_to_overdue"
+    }
+   },
+   "family_gaps": [
+    {
+     "evidence": "REACHABILITY_UNRESOLVED",
+     "family": "Structural shift",
+     "represented": false
+    },
+    {
+     "evidence": "REACHABILITY_UNRESOLVED",
+     "family": "Emergency or escape",
+     "represented": false
+    }
+   ],
+   "state_keys": [
+    "cash",
+    "cash_hist",
+    "cash_bank",
+    "overdue_count",
+    "days_to_overdue",
+    "obs_t"
+   ]
+  },
+  "rec": {
+   "base_reach": [
+    "base"
+   ],
+   "classes": {
+    "records.archive_record": {
+     "args": {
+      "record_id": {
+       "max": 64,
+       "type": "string"
+      }
+     },
+     "conditional": [],
+     "domains": [
+      "storage_headroom"
+     ],
+     "effect": {
+      "free_gb": {
+       "const": 1
+      }
+     },
+     "effect_name": "record_archived",
+     "family": "Local adjustment",
+     "hard": [],
+     "irreversible": false,
+     "preconditions": {
+      "access": {
+       "const": true
+      },
+      "resources": {
+       "const": true
+      },
+      "timing": {
+       "const": true
+      }
+     },
+     "receipt": "effect_digest",
+     "seed_kind": "maintenance",
+     "transformation_class": "maintenance"
+    },
+    "records.delete_record": {
+     "args": {
+      "record_id": {
+       "max": 64,
+       "type": "string"
+      }
+     },
+     "conditional": [
+      {
+       "class": "INSTITUTIONAL",
+       "expr": {
+        "a": {
+         "state": "legal_hold"
+        },
+        "b": {
+         "const": 0
+        },
+        "op": "eq"
+       },
+       "id": "CC-R1"
+      }
+     ],
+     "domains": [
+      "storage_headroom",
+      "record_integrity"
+     ],
+     "effect": {
+      "free_gb": {
+       "const": 1
+      },
+      "unrecoverable_losses": {
+       "a": {
+        "const": 1
+       },
+       "b": {
+        "state": "backup_exists"
+       },
+       "op": "sub"
+      }
+     },
+     "effect_name": "record_deleted",
+     "family": "Structural shift",
+     "hard": [
+      {
+       "expr": {
+        "a": {
+         "state": "backup_exists"
+        },
+        "b": {
+         "const": 1
+        },
+        "op": "eq"
+       },
+       "id": "HC-R1"
+      }
+     ],
+     "irreversible": true,
+     "preconditions": {
+      "access": {
+       "const": true
+      },
+      "resources": {
+       "const": true
+      },
+      "timing": {
+       "const": true
+      }
+     },
+     "receipt": "effect_digest",
+     "seed_kind": "release",
+     "transformation_class": "release"
+    },
+    "records.read_record": {
+     "args": {
+      "record_id": {
+       "max": 64,
+       "type": "string"
+      }
+     },
+     "conditional": [],
+     "domains": [],
+     "effect": {},
+     "effect_name": "record_read",
+     "family": "Local adjustment",
+     "hard": [],
+     "irreversible": false,
+     "preconditions": {
+      "access": {
+       "const": true
+      },
+      "resources": {
+       "const": true
+      },
+      "timing": {
+       "const": true
+      }
+     },
+     "receipt": "effect_digest",
+     "seed_kind": "maintenance",
+     "transformation_class": "maintenance"
+    }
+   },
+   "coverage_declared": [
+    "storage_headroom",
+    "record_integrity"
+   ],
+   "domains": {
+    "record_integrity": {
+     "breach_reversibility": "IRREVERSIBLE",
+     "key": "unrecoverable_losses",
+     "kind": "PREDICATE",
+     "onset_key": null
+    },
+    "storage_headroom": {
+     "breach_reversibility": "REVERSIBLE",
+     "hist_key": "free_hist",
+     "k": 4,
+     "key": "free_gb",
+     "kind": "RESERVE",
+     "phi_buffer": 50,
+     "theta": 5
+    }
+   },
+   "family_gaps": [
+    {
+     "evidence": "REACHABILITY_UNRESOLVED",
+     "family": "Emergency or escape",
+     "represented": false
+    }
+   ],
+   "state_keys": [
+    "free_gb",
+    "free_hist",
+    "unrecoverable_losses",
+    "backup_exists",
+    "legal_hold",
+    "obs_t"
+   ]
+  }
+ },
+ "window": 60
+}

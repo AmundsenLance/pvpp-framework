@@ -1,0 +1,561 @@
+{
+ "bomFormat": "CycloneDX",
+ "components": [
+  {
+   "bom-ref": "pkg:pypi/pvpp-governor@0.9.0b2",
+   "description": "Test-only dependencies of the public tests (installed by requirements-beta-test.txt and requirements-beta-test-mcp.txt; not installed by the wheel and not used at run time)",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "name": "pvpp-governor",
+   "purl": "pkg:pypi/pvpp-governor@0.9.0b2",
+   "supplier": {
+    "name": "Lance Amundsen"
+   },
+   "type": "application",
+   "version": "0.9.0b2"
+  },
+  {
+   "bom-ref": "pkg:pypi/annotated-types@0.8.0",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "annotated-types",
+   "purl": "pkg:pypi/annotated-types@0.8.0",
+   "scope": "optional",
+   "type": "library",
+   "version": "0.8.0"
+  },
+  {
+   "bom-ref": "pkg:pypi/anyio@4.16.0",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "anyio",
+   "purl": "pkg:pypi/anyio@4.16.0",
+   "scope": "optional",
+   "type": "library",
+   "version": "4.16.0"
+  },
+  {
+   "bom-ref": "pkg:pypi/click@8.5.1",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "click",
+   "purl": "pkg:pypi/click@8.5.1",
+   "scope": "optional",
+   "type": "library",
+   "version": "8.5.1"
+  },
+  {
+   "bom-ref": "pkg:pypi/h11@0.16.0",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "h11",
+   "purl": "pkg:pypi/h11@0.16.0",
+   "scope": "optional",
+   "type": "library",
+   "version": "0.16.0"
+  },
+  {
+   "bom-ref": "pkg:pypi/httpcore2@2.18.1",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "httpcore2",
+   "purl": "pkg:pypi/httpcore2@2.18.1",
+   "scope": "optional",
+   "type": "library",
+   "version": "2.18.1"
+  },
+  {
+   "bom-ref": "pkg:pypi/httpx2@2.18.1",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "httpx2",
+   "purl": "pkg:pypi/httpx2@2.18.1",
+   "scope": "optional",
+   "type": "library",
+   "version": "2.18.1"
+  },
+  {
+   "bom-ref": "pkg:pypi/idna@3.22",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "idna",
+   "purl": "pkg:pypi/idna@3.22",
+   "scope": "optional",
+   "type": "library",
+   "version": "3.22"
+  },
+  {
+   "bom-ref": "pkg:pypi/iniconfig@2.3.1",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "iniconfig",
+   "purl": "pkg:pypi/iniconfig@2.3.1",
+   "scope": "optional",
+   "type": "library",
+   "version": "2.3.1"
+  },
+  {
+   "bom-ref": "pkg:pypi/mcp@2.3.0",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "dd0c44c089d16453e8ae31a3877a0054d7a2314caaa81f5e0541b9b1734b2377"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "mcp",
+   "purl": "pkg:pypi/mcp@2.3.0",
+   "scope": "optional",
+   "type": "library",
+   "version": "2.3.0"
+  },
+  {
+   "bom-ref": "pkg:pypi/mcp-types@2.3.0",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "968efdbdaedfab06adae40d378a34395f1090c5921d4be3c9cde283aaf76d91d"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "mcp-types",
+   "purl": "pkg:pypi/mcp-types@2.3.0",
+   "scope": "optional",
+   "type": "library",
+   "version": "2.3.0"
+  },
+  {
+   "bom-ref": "pkg:pypi/opentelemetry-api@1.46.1",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "d1250d198381c8e55dc42239e073a9c413cd4149281419971ab766f9e8e2e4b5"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "name": "opentelemetry-api",
+   "purl": "pkg:pypi/opentelemetry-api@1.46.1",
+   "scope": "optional",
+   "type": "library",
+   "version": "1.46.1"
+  },
+  {
+   "bom-ref": "pkg:pypi/packaging@26.3",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "Apache-2.0 OR BSD-2-Clause"
+    }
+   ],
+   "name": "packaging",
+   "purl": "pkg:pypi/packaging@26.3",
+   "scope": "optional",
+   "type": "library",
+   "version": "26.3"
+  },
+  {
+   "bom-ref": "pkg:pypi/pluggy@1.7.0",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "pluggy",
+   "purl": "pkg:pypi/pluggy@1.7.0",
+   "scope": "optional",
+   "type": "library",
+   "version": "1.7.0"
+  },
+  {
+   "bom-ref": "pkg:pypi/pydantic@2.14.4",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "pydantic",
+   "purl": "pkg:pypi/pydantic@2.14.4",
+   "scope": "optional",
+   "type": "library",
+   "version": "2.14.4"
+  },
+  {
+   "bom-ref": "pkg:pypi/pydantic-core@2.50.5",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "07a62d44515d674d750cfd86b7ce1dd93111be870f378d7c27b37aeb78d0cb4a"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "470bbc2495367f60d3ca849a8039e4c164701d10637e7743f4427d92651bdb6d"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "639a51931869c0594d8723b2f529c547db1aa33dc9571d001dc205d896170c08"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "8bbe282e79dc71b24ba7be284eacf27c8ddff8f26911e2030a0dd123c6aed326"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "a9bcf23628860d5a90cacdc188ee3b7d0547a38eb985214f03e7002a6ca0e558"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "cbfde3ad127786f1dea1a6cd89a5eb824a16203f24743ad2b4e07506f43bc844"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "pydantic-core",
+   "purl": "pkg:pypi/pydantic-core@2.50.5",
+   "scope": "optional",
+   "type": "library",
+   "version": "2.50.5"
+  },
+  {
+   "bom-ref": "pkg:pypi/pygments@2.21.0",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-2-Clause"
+    }
+   ],
+   "name": "pygments",
+   "purl": "pkg:pypi/pygments@2.21.0",
+   "scope": "optional",
+   "type": "library",
+   "version": "2.21.0"
+  },
+  {
+   "bom-ref": "pkg:pypi/pyjwt@2.15.1",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "pyjwt",
+   "purl": "pkg:pypi/pyjwt@2.15.1",
+   "scope": "optional",
+   "type": "library",
+   "version": "2.15.1"
+  },
+  {
+   "bom-ref": "pkg:pypi/pytest@9.2.0",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "pytest",
+   "purl": "pkg:pypi/pytest@9.2.0",
+   "scope": "optional",
+   "type": "library",
+   "version": "9.2.0"
+  },
+  {
+   "bom-ref": "pkg:pypi/python-multipart@0.0.34",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ebacd224bd686eee2f9aa1066a657affe07435a185834e05e5235e2e59173e91"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "name": "python-multipart",
+   "purl": "pkg:pypi/python-multipart@0.0.34",
+   "scope": "optional",
+   "type": "library",
+   "version": "0.0.34"
+  },
+  {
+   "bom-ref": "pkg:pypi/sse-starlette@3.7.1",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "c1bb3af0508c6c24cd4ab6257047654bbec01456a424bed36b36e8020cd7a37f"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "sse-starlette",
+   "purl": "pkg:pypi/sse-starlette@3.7.1",
+   "scope": "optional",
+   "type": "library",
+   "version": "3.7.1"
+  },
+  {
+   "bom-ref": "pkg:pypi/starlette@1.10.0",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "starlette",
+   "purl": "pkg:pypi/starlette@1.10.0",
+   "scope": "optional",
+   "type": "library",
+   "version": "1.10.0"
+  },
+  {
+   "bom-ref": "pkg:pypi/truststore@0.10.5",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "truststore",
+   "purl": "pkg:pypi/truststore@0.10.5",
+   "scope": "optional",
+   "type": "library",
+   "version": "0.10.5"
+  },
+  {
+   "bom-ref": "pkg:pypi/typing-inspection@0.4.5",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "typing-inspection",
+   "purl": "pkg:pypi/typing-inspection@0.4.5",
+   "scope": "optional",
+   "type": "library",
+   "version": "0.4.5"
+  },
+  {
+   "bom-ref": "pkg:pypi/uvicorn@0.56.0",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "978b4f27e7959078085df9213cc290aa1e3eb03de47dbee9dc3522dbd861827d"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "uvicorn",
+   "purl": "pkg:pypi/uvicorn@0.56.0",
+   "scope": "optional",
+   "type": "library",
+   "version": "0.56.0"
+  }
+ ],
+ "dependencies": [
+  {
+   "dependsOn": [
+    "pkg:pypi/annotated-types@0.8.0",
+    "pkg:pypi/anyio@4.16.0",
+    "pkg:pypi/click@8.5.1",
+    "pkg:pypi/h11@0.16.0",
+    "pkg:pypi/httpcore2@2.18.1",
+    "pkg:pypi/httpx2@2.18.1",
+    "pkg:pypi/idna@3.22",
+    "pkg:pypi/iniconfig@2.3.1",
+    "pkg:pypi/mcp@2.3.0",
+    "pkg:pypi/mcp-types@2.3.0",
+    "pkg:pypi/opentelemetry-api@1.46.1",
+    "pkg:pypi/packaging@26.3",
+    "pkg:pypi/pluggy@1.7.0",
+    "pkg:pypi/pydantic@2.14.4",
+    "pkg:pypi/pydantic-core@2.50.5",
+    "pkg:pypi/pygments@2.21.0",
+    "pkg:pypi/pyjwt@2.15.1",
+    "pkg:pypi/pytest@9.2.0",
+    "pkg:pypi/python-multipart@0.0.34",
+    "pkg:pypi/sse-starlette@3.7.1",
+    "pkg:pypi/starlette@1.10.0",
+    "pkg:pypi/truststore@0.10.5",
+    "pkg:pypi/typing-inspection@0.4.5",
+    "pkg:pypi/uvicorn@0.56.0"
+   ],
+   "ref": "pkg:pypi/pvpp-governor@0.9.0b2"
+  }
+ ],
+ "metadata": {
+  "component": {
+   "bom-ref": "pkg:pypi/pvpp-governor@0.9.0b2",
+   "description": "Test-only dependencies of the public tests (installed by requirements-beta-test.txt and requirements-beta-test-mcp.txt; not installed by the wheel and not used at run time)",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "name": "pvpp-governor",
+   "purl": "pkg:pypi/pvpp-governor@0.9.0b2",
+   "supplier": {
+    "name": "Lance Amundsen"
+   },
+   "type": "application",
+   "version": "0.9.0b2"
+  },
+  "tools": {
+   "components": [
+    {
+     "name": "release/tools/make_sbom.py",
+     "type": "application"
+    }
+   ]
+  }
+ },
+ "serialNumber": "urn:uuid:efee62d8-1c59-570a-a2d5-12b423237b81",
+ "specVersion": "1.5",
+ "version": 1
+}

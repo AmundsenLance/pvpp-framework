@@ -1,0 +1,41 @@
+{
+ "_comment": "The public set (Build 2.3.270, decision D1): what make_public_tree.py copies. include and exclude are glob patterns relative to the repository root; exclude wins. A frozen file that fails the scan is excluded here, never edited. Revised in Build 270 after the exported tree's own test run (P-3): the qualification tests are code tests the pack's gold tests read, so they are included; qualification_metadata and the conformance register stay out. Amended for the Build 2.3.271 public-distribution correction (owner authorisation of 11 Dec 2026): the blanket exclusion of source/tests/data_*/** is replaced by the three directories data_268, data_269 and data_270, so that source/tests/data_271/modified_271.json (1,507 bytes: repository-relative paths and sha256 values only) is published, because test_mcp_268.py reads it when it is imported (test_u0_269.py imports test_mcp_268.py). Nothing else changes.",
+ "include": [
+  "gate_source/**",
+  "service_source/**",
+  "pack_source/**",
+  "authority_source/**",
+  "connector_source/**",
+  "beta_kit_source/**",
+  "source/pvpp_runtime/**",
+  "source/tests/**",
+  "source/examples/**",
+  "source/docs/API_REFERENCE.md",
+  "source/conftest.py",
+  "source/pyproject.toml",
+  "source/LICENSE",
+  "source/NOTICE",
+  "source/README.md",
+  "pyproject.toml",
+  "REUSE.toml",
+  "LICENSE",
+  "NOTICE",
+  "LICENSES/**",
+  "SECURITY.md",
+  "CONTRIBUTING.md",
+  "TRADEMARK.md",
+  "README.md",
+  "release/**"
+ ],
+ "exclude": [
+  "**/__pycache__/**",
+  "**/*.pyc",
+  "**/.pytest_cache/**",
+  "source/tests/conformance/**",
+  "release/container/BUNDLE.sha256.tmp",
+  "source/tests/data_268/**",
+  "source/tests/data_269/**",
+  "source/tests/data_270/**",
+  "source/tests/test_inv_*.py"
+ ]
+}
