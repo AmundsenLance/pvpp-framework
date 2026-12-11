@@ -1,5 +1,0 @@
-# Build 242 qualification scope
-
-The HDP241 local process deployment suite found a valid recovery-to-host-sync transition refused by Candidate 241. synchronize_state required PROVIDER_SIGNED_RECEIPT_VERIFIED while explicit recovery records RECOVERY_SIGNED_RECEIPT_VERIFIED. Build 242 adds the recovery basis to this existing provenance check. Unknown bases remain refused. Two focused cases cover acceptance and negative preservation. No architecture or frozen core/conformance changes.
-
-The same local deployment profile is rerun against the installed wheel. Its trusted single-owner loopback HTTP service uses a persistent synthetic effect ledger, provider signing key, signed absolute host snapshots, and a host-owned verification bridge. This is process-boundary and persistence evidence for this local profile, not complete external production deployment qualification. Source authenticity beyond trusted key ownership, remote transport security, hostile users, multi-owner concurrency and power-loss behavior remain outside scope. MODEL remains regression-only; GOVERNED evidence is bounded; production NO-GO.

@@ -1,9 +1,0 @@
-{
-  "parent_archive": "PVPP_Governor_1.0_Build_2.3.255_Phase2_Candidate_v0.1.zip",
-  "parent_sha256": "b52627f6d8caba137c6721c104e02910d986dec73011483e060062867d98f591",
-  "frozen_register_path": "source/conformance/test_register.json",
-  "frozen_register_sha256": "82dfdf4182d6e4a375cc18a41faf7f17760faa9ae42b6ba57641749a4d86f7d8",
-  "parent_manifest_sha256": "47b28bcda7bc50911514478125b12f80bedb54a89806b611a4bf96ba69cba2a7",
-  "time_check": "UNAUTHENTICATED",
-  "evidence_basis": "Hash-bound frozen register in preserved 255 parent and its manifest; no authenticated historical timing or model first commit time is asserted."
-}
