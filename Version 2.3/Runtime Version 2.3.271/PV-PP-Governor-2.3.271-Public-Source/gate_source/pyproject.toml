@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pvpp-governor-gate"
+version = "2.3.259"
+requires-python = ">=3.12"
+dependencies = ["jsonschema==4.26.0"]
+
+[tool.setuptools.package-data]
+pvpp_governor_gate = ["*.json"]
