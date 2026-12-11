@@ -1,0 +1,20 @@
+{
+ "_comment": "Build 2.3.271 approved change set (CR-271-2 v0.3 section 11, approved by the owner 8 Dec 2026): five modified non-test files at these exact bytes, one added file. Author-run, non-independent.",
+ "added": {
+  "gate_source/pvpp_governor_gate/gate_api_v0.4.2.json": "f5fa9dd6ffab870da5b0a8d7774654a14ff96bc1c388ea09abb5832d75c73d59"
+ },
+ "build_270_sha256": {
+  "gate_source/pvpp_governor_gate/gate.py": "4cb4d1273eee87ae988fc3590c21f1a4ab5049fce584ea00566d5c1f52cb571c",
+  "gate_source/pvpp_governor_gate/host.py": "b2faf789b0ac5bd727155f1f13c8551046d1b8a9243f4903558058b80a7a1bd3",
+  "pack_source/pvpp_domain_pack/pack.py": "c038dd72c282346dcae79f052c476af6bd4c313d6062ed1b663c28dd6912604f",
+  "service_source/pvpp_governor_service/__main__.py": "ccd9e80aeb3c66c9e7b1745d0825968231337a35959a67a804939ecd51119a26",
+  "source/pvpp_runtime/api.py": "efea8c607ff8db0eb56713185a7b3ecc26ece03a97ed9b6b0ae017c4d0c27d7a"
+ },
+ "modified": {
+  "gate_source/pvpp_governor_gate/gate.py": "59aa3cac0496cf6797e06a344c7530880acb329a68a5f08ff84f093577596734",
+  "gate_source/pvpp_governor_gate/host.py": "71fa9e0bfec108d32e662f8a876886fb694b319d8f2cb150551730416e78d186",
+  "pack_source/pvpp_domain_pack/pack.py": "97207a7db55385e2265257870a552f21fb269741f61ec90c5131151fc2ecbc2a",
+  "service_source/pvpp_governor_service/__main__.py": "e75364b181a733e9393241fd04c16a5a51135a86fafe1c5bbccac77a7940d109",
+  "source/pvpp_runtime/api.py": "8279d1efbe4724ff8265c900d4e9277662f57e80ab5de74be28057001d5ca18f"
+ }
+}
