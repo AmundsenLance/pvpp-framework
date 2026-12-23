@@ -2,9 +2,9 @@
 
 **Productive Value–Productive Power (PV-PP) | Framework Version 2.3 | Governor Beta 0.9.0b2 (Build 2.3.271)**
 
-The **Productive Value–Productive Power (PV-PP) framework** is a non-scalar approach to modeling human interaction, decision making, behavior, cooperation and viability. This repository provides the public conceptual material, formal framework specifications, technical documentation and executable software implementation.
+The **open-source Productive Value–Productive Power (PV-PP) framework** is a non-scalar approach to modeling human interaction, decision making, behavior, cooperation and viability. This repository provides the public conceptual material, formal framework specifications, technical documentation and executable software implementation.
 
-[Framework website](https://amundsenlance.github.io/pvpp-framework/) · [Technical documentation](Version%202.3/Documentation/) · [Formal framework](Version%202.3/Framework/) · [Runtime source](Version%202.3/Runtime%20Version%202.3.271/PV-PP-Governor-2.3.271-Public-Source/) · [Download runtime ZIP](Version%202.3/Runtime%20Version%202.3.271/PV-PP-Governor-2.3.271-Public-Source.zip)
+[Framework website](https://amundsenlance.github.io/pvpp-framework/) · [Technical documentation](Version%202.3/Documentation/) · [Formal framework](Version%202.3/Framework/) · [Runtime source](Version%202.3/Runtime%20Version%202.3.271/PV-PP-Governor-2.3.271-Public-Source/) · [Download runtime ZIP](Version%202.3/Runtime%20Version%202.3.271/PV-PP-Governor-2.3.271-Public-Source.zip) · [Licensing](#8-licensing-provenance-and-contributions)
 
 > **Software status:** The Governor is an advisory-only beta, intended for research, evaluation and integration experiments. It is not an enforcement or safety system and is not qualified for production use.
 
@@ -146,6 +146,7 @@ pvpp-framework/
 └── Version 2.3/
     ├── Documentation/
     ├── Framework/
+    │   ├── license.md
     │   ├── 10 Core Framework/
     │   ├── 15 Operators/
     │   ├── 20 Stack and Layer Governance/
@@ -157,9 +158,11 @@ pvpp-framework/
 
 ## 8. Licensing, provenance and contributions
 
-The runtime distribution includes an [Apache License 2.0](Version%202.3/Runtime%20Version%202.3.271/PV-PP-Governor-2.3.271-Public-Source/LICENSE), NOTICE and licensing metadata. Consult those files for the scope and terms of the software license.
+- **Formal framework documents.** The Version 2.3 Word specifications are licensed under [CC BY 4.0](Version%202.3/Framework/license.md).
+- **Technical guides.** The four Edition 2.3 guides license their text under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The documentation ZIP identifies the included book text as CC BY 4.0 and the accompanying code, AI rules and prompts as Apache-2.0.
+- **Runtime.** PV-PP Governor Build 2.3.271 is open-source software under [Apache-2.0](Version%202.3/Runtime%20Version%202.3.271/PV-PP-Governor-2.3.271-Public-Source/LICENSE). See the runtime distribution’s NOTICE and licensing metadata for details.
 
-The runtime license does not automatically establish a license for the separate framework specifications, mathematical guides, book or website content. Consult any notices accompanying those materials. Where separate reuse terms are not stated, seek clarification from the author before redistribution or adaptation.
+The separately published books, papers and website materials are subject to their own reuse terms.
 
 **Framework author and project owner:** Lance Amundsen, independent researcher and developer.
 
