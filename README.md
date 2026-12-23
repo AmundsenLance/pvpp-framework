@@ -25,7 +25,7 @@ Rather than requiring every relevant capability to be reduced to a single utilit
 - [Public framework overview](https://amundsenlance.github.io/pvpp-framework/) — introduction to the concepts and their applications.
 - [Worked example](https://amundsenlance.github.io/pvpp-framework/worked-example.html) — a concrete illustration of the framework.
 - [The beginning](https://amundsenlance.github.io/pvpp-framework/the-beginning.html) — historical origin of the model and its early development.
-- [Selfish Cooperation](Version%202.3/Documentation/Selfish_Cooperation_Book_v2.3_R62_Optimized_9pt.pdf) — book-length introduction to the conceptual foundations and implications of PV-PP.
+- [Selfish Cooperation](https://amundsenlance.github.io/Selfish-Cooperation/) — book-length introduction to the conceptual foundations and implications of PV-PP.
 
 ## 2. The mathematics and formal framework
 
@@ -50,11 +50,11 @@ The [Documentation directory](Version%202.3/Documentation/) contains the princip
 
 | Document | Purpose |
 | --- | --- |
-| [Getting Started Guide — Edition 2.3](Version%202.3/Documentation/PVPP_Getting_Started_Ed2.3_draft_B4r1.pdf) | Introduction and orientation for new readers and developers. |
+| [Getting Started Guide — Edition 2.3](Version%202.3/Documentation/PVPP_Getting_Started_Ed2.3_draft_C1.pdf) | Introduction and orientation for new readers and developers. |
 | [Mathematics Guide — Edition 2.3](Version%202.3/Documentation/PVPP_Mathematics_Guide_Master_Ed2.3.pdf) | Mathematical concepts and formal structure. |
-| [Programmer's Guide — Edition 2.3](Version%202.3/Documentation/PVPP_Programmers_Guide_Ed2.3_draft_B7b.pdf) | Programming concepts and implementation guidance. |
-| [Programmer's Reference — Edition 2.3](Version%202.3/Documentation/PVPP_Programmers_Reference_Ed2.3_draft_B6.pdf) | Detailed programming reference. |
-| [Selfish Cooperation](Version%202.3/Documentation/Selfish_Cooperation_Book_v2.3_R62_Optimized_9pt.pdf) | Conceptual foundations, human interaction and cooperation. |
+| [Programmer's Guide — Edition 2.3](Version%202.3/Documentation/PVPP_Programmers_Guide_Ed2.3_draft_C4.pdf) | Programming concepts and implementation guidance. |
+| [Programmer's Reference — Edition 2.3](Version%202.3/Documentation/PVPP_Programmers_Reference_Ed2.3_draft_C6.pdf) | Detailed programming reference. |
+| [Selfish Cooperation](https://amundsenlance.github.io/Selfish-Cooperation/) | Conceptual foundations, human interaction and cooperation. |
 
 The edition 2.3 guides marked as drafts in their filenames are working technical documents. For installation, supported configurations and the exact interface of the distributed beta, consult the runtime-specific documentation and schemas in Section 4.
 
